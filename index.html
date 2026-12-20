@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SynthMind · A film by Mak Žiga</title>
+<meta name="description" content="One minute inside SynthMind, the app I built to let my AI agents work together.">
+<meta property="og:title" content="SynthMind · A film by Mak Žiga">
+<meta property="og:image" content="https://makziga.github.io/synthmind-showcase/cover.png">
+<meta name="theme-color" content="#050608">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050608;color:#f3f1e8;font:16px/1.45 system-ui,sans-serif;min-height:100svh;display:grid;place-items:center;color-scheme:dark}
+main{width:min(95vw,1600px,calc((100svh - 135px) * 16 / 9));margin:20px auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header{margin-bottom:16px} footer{margin-top:14px;font-size:14px}
+h1{display:flex;align-items:baseline;gap:12px;font-size:22px;letter-spacing:-.8px;margin:0;font-weight:600}
+small,time{font:400 14px/1.4 system-ui;color:#abb0bc;letter-spacing:0}
+a{color:#ced5e3;text-underline-offset:4px;text-decoration-color:#555965}
+a:hover{color:white;text-decoration-color:white}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:black;border-radius:12px;outline:1px solid #ffffff16}
+@media(max-width:600px){main{width:96vw}header,footer{padding:0 5px}h1{font-size:19px;gap:8px}time{font-size:12px}footer{font-size:13px}}
+@media(orientation:landscape) and (max-height:490px){header,footer{display:none}main{width:min(100vw,177.777svh);margin:0}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>SynthMind <small>by <a href="https://github.com/makziga">Mak Žiga</a></small></h1><time datetime="PT1M">1:00 · 1080p60</time></header>
+<video aria-label="SynthMind, a one-minute illustrated walkthrough" controls playsinline preload="metadata" poster="cover.png" src="SynthMind.mp4"></video>
+<footer><a href="https://github.com/makziga/synthmind-showcase#how-it-works">How SynthMind works</a><a href="SynthMind.mp4" download>Download MP4 ↓</a></footer>
+</main>
+<script>
+const player = document.querySelector('video')
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) player.play().catch(() => {})
+</script>
+</body>
+</html>
